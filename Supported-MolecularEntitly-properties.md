@@ -1,11 +1,10 @@
-# Supported MolecularEntitly properties
-## Required properties
+# Required properties
 
 * identifier,
 * name,
 * url.
 
-## Optional properties
+# Optional properties
 
 * inChIKey,
 * inChI,
